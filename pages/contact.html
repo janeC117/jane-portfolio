@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Jane John</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html" class="nav-logo">JJ</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="section">
+      <h2 class="section-title">Contact Me</h2>
+      <p>Feel free to reach through any of the following channels below:</p>
+
+      <br />
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:j.john6428@miva.edu.ng">j.john6428@miva.edu.ng</a>
+      </p>
+      <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/janeC117" target="_blank"
+          >github.com/janeC117</a
+        >
+      </p>
+      <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://linkedin.com/in/jane-john-3040852b9" target="_blank"
+          >linkedin.com/in/jane-john-3040852b9</a
+        >
+      </p>
+      <p><strong>Location:</strong> Lagos, Nigeria</p>
+
+      <br />
+
+      <h2 class="section-title">Send me a Message</h2>
+
+      <form id="contactForm" onsubmit="return validateForm();">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            name="name"
+            required
+          />
+          <p id="nameError" class="error-msg">Please enter your full name.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="text"
+            id="email"
+            placeholder="Enter your email"
+            name="email"
+            required
+          />
+          <p id="emailError" class="error-msg">
+            Please enter a valid email address.
+          </p>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="text"
+            id="phone"
+            placeholder="Enter your phone number"
+            name="phone"
+          />
+          <p id="phoneError" class="error-msg">
+            Phone number must contain digits only.
+          </p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message here..."
+          ></textarea>
+          <p id="messageError" class="error-msg">Please write a message.</p>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p
+        id="successMsg"
+        style="display: none; color: #64ffda; margin-top: 15px"
+      >
+        Message sent successfully!
+      </p>
+    </section>
+
+    <footer>
+      <p>Designed and Built by Jane John &copy; 2026</p>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
